@@ -1,0 +1,4 @@
+interface:
+  display_name: "CodeGraph Interaction Model"
+  short_description: "Extract reusable route interaction models"
+  default_prompt: "Use $codegraph-interaction-model to analyze this reference route and produce a reusable interaction model."
